@@ -1,0 +1,22 @@
+{
+  "name": "com.degubites.materialtk",
+  "version": "0.1.0",
+  "displayName": "MaterialTK",
+  "description": "Material 3-inspired runtime UI components for Unity UI Toolkit.",
+  "unity": "6000.3",
+  "license": "BSD-3-Clause",
+  "dependencies": {
+    "com.unity.modules.accessibility": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Settings Gallery",
+      "description": "The runtime pilot gallery and pause/settings sample.",
+      "path": "Samples~/SettingsGallery"
+    }
+  ],
+  "author": {
+    "name": "nicotina04"
+  },
+  "documentationUrl": "https://github.com/degubites/MaterialTK#readme"
+}
